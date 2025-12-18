@@ -8,12 +8,49 @@ export default {
     start: "Get started",
   },
 
-  skillsTitle: "Skills",
+ skillsTitle: "Skills",
   skills: [
-    { title: "Speaking", desc: "Improve your English skills and confidence.Live classes and interactive lessons online. 20% extra free for a limited time onlyLearn English online and improve your skills through our high-quality coursesand resources – all designed for adult language learners." },
-    { title: "Writing", desc: "Writing skills" },
-    { title: "Reading", desc: "Reading comprehension" },
-    { title: "Listening", desc: "Listening practice" },
+    {
+      key: "speaking",
+      title: "Speaking",
+      desc1:
+        "Improve your English skills and confidence. Live classes and interactive lessons online. 20% extra free for a limited time only",
+      desc2:
+        "Learn English online and improve your skills through our high-quality coursesand resources – all designed for adult language learners.",
+      btn: "Learn more",
+      img: "speaking.png",
+      big: true,
+    },
+    {
+      key: "writing",
+      title: "Writing",
+      desc1:
+        "Develop strong writing skills.",
+      desc2:
+        "One of the most important and extensive areas of natural science, the science that studies substances, also their composition ",
+      btn: "Learn more",
+      img: "writing.png",
+    },
+    {
+      key: "reading",
+      title: "Reading",
+      desc1:
+        "Improve your English skills and confidence. Live classes and interactive lessons online. 20% extra free for a limited time only",
+      desc2:
+        "perception and response actions of the user resulting from the use and/or upcoming use   of the product, system or service",
+      btn: "Learn more",
+      img: "reading.png",
+    },
+    {
+      key: "listening",
+      title: "Listening",
+      desc1:
+        "Here you can find activities to practiseyour listening skills. Listening will help youto improve your understanding ",
+      desc2:
+        "Here you can find activities to practiseyour listening skills. Listening will help youto improve your understanding ",
+      btn: "Learn more",
+      img: "listening.png",
+    },
   ],
 
   about: {

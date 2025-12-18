@@ -8,12 +8,48 @@ export default {
     start: "Boshlash",
   },
 
-  skillsTitle: "Ko‘nikmalar",
+ skillsTitle: "Ko‘nikmalar",
   skills: [
-    { title: "Speaking", desc: "Nutq va ishonchni oshirish" },
-    { title: "Writing", desc: "Yozma ko‘nikmalarni rivojlantirish" },
-    { title: "Reading", desc: "O‘qish va tushunish" },
-    { title: "Listening", desc: "Tinglab tushunish" },
+    {
+      key: "speaking",
+      title: "Speaking",
+      desc1: "Ingliz tilini bilish va o'ziga bo'lgan ishonchni oshiring. Jonli darslar va onlayn interaktiv darslar. Faqat cheklangan vaqt uchun 20% qo'shimcha bepul",
+      desc2:
+        "Bizning yuqori sifatli kurslarimiz va resurslarimiz orqali ingliz tilini onlayn o'rganing va o'z mahoratingizni oshiring - barchasi kattalar tilini o'rganuvchilar uchun mo'ljallangan.",
+      btn: "Batafsil",
+      img: "speaking.png",
+      big: true,
+    },
+    {
+      key: "writing",
+      title: "Writing",
+      desc1:
+        "Yozma nutqni rivojlantirish va fikrlarni to‘g‘ri ifodalash.",
+      desc2:
+        "Eng muhim va keng qamrovlilaridan biri tabiatshunoslik sohalari, bu fan moddalarni, shuningdek ularning tarkibini o'rganadi",
+      btn: "Batafsil",
+      img: "writing.png",
+    },
+    {
+      key: "reading",
+      title: "Reading",
+      desc1:
+        "Matnni o‘qish va mazmunini tushunish.",
+      desc2:
+        "foydalanuvchining idrok etish va javob harakatlarifoydalanish va/yoki kelgusida foydalanish natijasida mahsulot, tizim yoki xizmat",
+      btn: "Batafsil",
+      img: "reading.png",
+    },
+    {
+      key: "listening",
+      title: "Listening",
+      desc1:
+        "Bu yerda siz tinglash qobiliyatingizni mashq qilish uchun mashg'ulotlar topishingiz mumkin. Tinglash tushunishingizni yaxshilashga yordam beradi",
+      desc2:
+        "Eshitish orqali tilni yaxshiroq o‘zlashtiring.",
+      btn: "Batafsil",
+      img: "listening.png",
+    },
   ],
 
   about: {
